@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">Alke Wallet</string>
+    <string name="splash_app_name">Alke Wallet</string>
+    <string name="splash_logo_content_desc">Logo de Alke Wallet</string>
+    <string name="auth_selector_title">Alke Wallet</string>
+    <string name="auth_selector_create_account">Crear nueva cuenta</string>
+    <string name="auth_selector_have_account">Ya tiene cuenta</string>
+    <string name="login_title">Login</string>
+    <string name="signup_title">Crear cuenta</string>
+    <string name="label_name">Nombre</string>
+    <string name="label_last_name">Apellido</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Contrasena</string>
+    <string name="label_confirm_password">Confirmar contrasena</string>
+    <string name="login_forgot_password">Olvidaste tu contrasena</string>
+    <string name="login_action">Login</string>
+    <string name="login_create_account">Crear una nueva cuenta</string>
+    <string name="signup_action">Crear cuenta</string>
+    <string name="signup_have_account">Ya tiene cuenta</string>
+
+    <string name="home_title">Inicio</string>
+    <string name="home_greeting">Hola, Andrea</string>
+    <string name="home_balance_label">Balance</string>
+    <string name="home_balance_amount">$ 12.580</string>
+    <string name="home_send_money">Enviar dinero</string>
+    <string name="home_request_money">Ingresar dinero</string>
+    <string name="home_transactions_title">Movimientos</string>
+    <string name="home_transaction_in">Ingreso</string>
+    <string name="home_transaction_out">Envio</string>
+    <string name="home_empty_title">Sin movimientos</string>
+    <string name="home_empty_description">Aun no registras movimientos. Cuando envies o recibas dinero apareceran aqui.</string>
+    <string name="home_transaction_item_1_date">12 Sep 2025</string>
+    <string name="home_transaction_item_2_date">08 Sep 2025</string>
+    <string name="home_transaction_item_3_date">02 Sep 2025</string>
+    <string name="home_transaction_item_1_amount">+ $ 4.500</string>
+    <string name="home_transaction_item_2_amount">- $ 1.250</string>
+    <string name="home_transaction_item_3_amount">+ $ 2.000</string>
+    <string name="home_transaction_item_1_title">Ingreso</string>
+    <string name="home_transaction_item_2_title">Envio</string>
+    <string name="home_transaction_item_3_title">Ingreso</string>
+
+    <string name="profile_title">Mi perfil</string>
+    <string name="profile_name">Andrea Martinez</string>
+    <string name="profile_edit">Editar perfil</string>
+    <string name="profile_row_personal">Datos personales</string>
+    <string name="profile_row_cards">Tarjetas</string>
+    <string name="profile_row_security">Seguridad</string>
+    <string name="profile_row_help">Ayuda</string>
+
+    <string name="send_money_title">Enviar dinero</string>
+    <string name="request_money_title">Solicitar dinero</string>
+    <string name="action_back">Volver</string>
+    <string name="label_amount">Monto</string>
+    <string name="label_note">Nota (opcional)</string>
+    <string name="action_continue">Continuar</string>
+    <string name="contact_name">Diego Gonzalez</string>
+    <string name="contact_email">diego@alkewallet.com</string>
+
+    <string name="content_profile_photo">Foto de perfil</string>
+    <string name="content_notifications">Notificaciones</string>
+    <string name="content_edit">Editar</string>
+    <string name="content_chevron">Ir al detalle</string>
+    <string name="content_back">Volver</string>
+    <string name="content_empty_state">Estado vacio</string>
+    <string name="content_profile_icon">Icono de perfil</string>
+    <string name="content_row_icon">Icono de opcion</string>
+</resources>

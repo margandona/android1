@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="alke_blue">#7BC9F4</color>
+    <color name="alke_blue_dark">#3BA6DE</color>
+    <color name="alke_green">#5CC889</color>
+    <color name="alke_gray_900">#1B1F23</color>
+    <color name="alke_gray_700">#4B5563</color>
+    <color name="alke_gray_400">#9CA3AF</color>
+    <color name="alke_gray_200">#E5E7EB</color>
+    <color name="alke_gray_100">#F3F4F6</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
